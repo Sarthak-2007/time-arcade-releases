@@ -1,9 +1,9 @@
 {
-  "apk_version": 12,
+  "apk_version": 11,
   "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_Godot_v10.apk",
-  "apk_sha256": "d6be13b24a18988206e50dc94292ee818126696d1ede891feaeffee66ec90a7a",
+  "apk_sha256": "ab84be7568abb7f3378636e898efe3d4f230a2d64be7cb991c02e8c5d6808c9a",
   "pck_version": 12,
   "pck_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_Godot_v10.pck",
-  "pck_sha256": "0c28c79884a1388c8a2b4c2f897ddbd585f226ef70d2e0ad4c1f5a4513aac08f",
-  "min_apk_version": 12
+  "pck_sha256": "3bc26147048d22edeb588131592690c8bdcabbf216f391d87e5cdb8a887768bc",
+  "min_apk_version": 11
 }
