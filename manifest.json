@@ -1,5 +1,6 @@
 {
-  "apk_version": 28,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v28.apk",
-  "apk_sha256": "7e6a704f96cfec84d43189dc1c31e5a7a05848eda45aeb152ef8346d7590af51"
+  "apk_version": 29,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v29.apk",
+  "apk_sha256": "2617ecb69987bb3dbca15203b89e19d879fd9a4dfd8967e57af1a2b00b782b9f",
+  "changelog": "1. Partner clock now stays accurate even when their app is closed.\n2. SYNCED counts all the time you both studied together, including while an app was closed.\n3. Overdrive fire now heats like an actual star — the hotter a star burns, the more the light it emits shifts, and your bay does the same: the light it throws onto the faceplate follows its heat, and the divider between your desks melts with it. M red, K orange, G gold like the Sun, F/A white-gold, O/B blue-white at peak heat.\n4. New dual pinhole LEDs: HERE for present, REC for studying.\n5. New avatar: ARCTIC.\n6. Milestone popups, incoming paper bonks, visual refresh."
 }
