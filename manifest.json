@@ -1,6 +1,6 @@
 {
-  "apk_version": 31,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v31.apk",
-  "apk_sha256": "cb3413bb9daabcd387a689fa5c4a5ad5eca8735b9810cebede02ee5955717148",
-  "changelog": "1. Real sounds: every click, clack and chime is now a real recording — tape deck, split-flap, glass, paper, brass bell.\n2. Fast taps are no longer eaten. Tok-tok-tok lands every time.\n3. Sound and haptic hit on the impact — the flap strike, the shutter landing.\n4. Haptics retuned light, on the Blockit scale, and rapid taps tighten instead of turning muddy.\n5. Compact START/STOP plunger and a machined status pill."
+  "apk_version": 30,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v30.apk",
+  "apk_sha256": "c8c0a690ef8194da83452629fd2ce1d779c40fdc2910ffd744c100ca2e02f66f",
+  "changelog": "1. HERE stays lit while you are in the app, and goes dark when you leave it.\n2. Presence no longer gets stuck: swiping the app away marks you away, and a stale \"live\" fades on its own.\n3. Your clock now checks in every 10 minutes while running, so your partner's screen self-heals.\n4. Hold to stop: press and hold to bank your session, so a stray tap cannot end it.\n5. Sync hardening and a fresh coat on the deck."
 }
