@@ -1,6 +1,6 @@
 {
-  "apk_version": 43,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v43.apk",
-  "apk_sha256": "a460a14685cd7f3015386bed9cac2259ca64d7c8300c0ad9dca3e24c2e7fc20d",
-  "changelog": "1. Lamp realtime both sides, synced, simple.\n2. Partner clock and SYNCED keep counting across midnight.\n3. Room listeners reconnect on their own, cache shown as cache.\n4. Stakes terms lock in, settle or void needs both sides.\n5. Push reaches the right device, one event one notification.\n6. Widget and background show live truth, joining confirmed by server."
+  "apk_version": 46,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v46.apk",
+  "apk_sha256": "e6f3fe525ecb8637ca9ec152340785f2cb93e2d8698417093cd04f7444313ca3",
+  "changelog": "1. SYNCED overlap is calculated from recorded session intervals [SYNC].\n2. A fresh room join rejects a room code that does not exist [ROOMS].\n3. Notification channels use the final buzz, crown, knock and clack sounds [PUSH].\n4. The push relay accepts both the current and older app routes [PUSH].\n5. Vault PIN fields hide digits while typing [UX].\n6. Your own closed shutter is remembered after restart [UX]."
 }
