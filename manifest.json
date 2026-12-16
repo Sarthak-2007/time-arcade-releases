@@ -1,6 +1,6 @@
 {
-  "apk_version": 46,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v46.apk",
-  "apk_sha256": "e6f3fe525ecb8637ca9ec152340785f2cb93e2d8698417093cd04f7444313ca3",
-  "changelog": "1. SYNCED overlap is calculated from recorded session intervals [SYNC].\n2. A fresh room join rejects a room code that does not exist [ROOMS].\n3. Notification channels use the final buzz, crown, knock and clack sounds [PUSH].\n4. The push relay accepts both the current and older app routes [PUSH].\n5. Vault PIN fields hide digits while typing [UX].\n6. Your own closed shutter is remembered after restart [UX]."
+  "apk_version": 48,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v48.apk",
+  "apk_sha256": "9fd0ef061fd5db1270ecf76ca8191f7c460efd71ef9e38f8eb7f8561ee3f2ea7",
+  "changelog": "1. A denied member write no longer unlinks the room, and member records self-heal when the room is not full [ROOMS].\n2. Closed-app alerts arrive through system notification channels with final sounds, and duplicate alerts are deduplicated [PUSH].\n3. Room listeners reattach when stalled, and cached partner data no longer lights live indicators [SYNC].\n4. Cross-midnight rollover preserves post-midnight study time across reopening [CLOCK].\n5. SYNCED rebuilds from study intervals when tapes change [SYNC].\n6. Custom target stakes from 1 to 99 hours lock and settle with server timing tolerance [STAKES].\n7. Widget and ongoing service clear stopped sessions more reliably [WIDGET].\n8. Paper-ball throws work in all directions, and longer wager text wraps cleanly [UX]."
 }
