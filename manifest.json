@@ -1,6 +1,6 @@
 {
-  "apk_version": 48,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v48.apk",
-  "apk_sha256": "9fd0ef061fd5db1270ecf76ca8191f7c460efd71ef9e38f8eb7f8561ee3f2ea7",
-  "changelog": "1. A denied member write no longer unlinks the room, and member records self-heal when the room is not full [ROOMS].\n2. Closed-app alerts arrive through system notification channels with final sounds, and duplicate alerts are deduplicated [PUSH].\n3. Room listeners reattach when stalled, and cached partner data no longer lights live indicators [SYNC].\n4. Cross-midnight rollover preserves post-midnight study time across reopening [CLOCK].\n5. SYNCED rebuilds from study intervals when tapes change [SYNC].\n6. Custom target stakes from 1 to 99 hours lock and settle with server timing tolerance [STAKES].\n7. Widget and ongoing service clear stopped sessions more reliably [WIDGET].\n8. Paper-ball throws work in all directions, and longer wager text wraps cleanly [UX]."
+  "apk_version": 49,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v49.apk",
+  "apk_sha256": "cafbb5137f89597ae2341ca59b84a771a8932859182ba80824fa6e54760d6955",
+  "changelog": "1. Native bridge calls are no longer blocked by the method check that prevented Firebase calls in v48 [SYNC]."
 }
