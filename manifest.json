@@ -1,6 +1,6 @@
 {
-  "apk_version": 49,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v49.apk",
-  "apk_sha256": "cafbb5137f89597ae2341ca59b84a771a8932859182ba80824fa6e54760d6955",
-  "changelog": "1. Native bridge calls are no longer blocked by the method check that prevented Firebase calls in v48 [SYNC]."
+  "apk_version": 51,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v51.apk",
+  "apk_sha256": "44e26ee612d02975fa7c9b2580eb0a4b612e7dd2229a790369008021ddef4c99",
+  "changelog": "1. Partner lamp and shutter commands are stored with revision and time, so they survive the partner app being closed and stale state does not overwrite a newer command [SYNC].\n2. Member write permission errors run membership repair before showing cloud offline [SYNC].\n3. Playful desk notifications are suppressed while already in the app, with an in-app alert banner instead [PUSH].\n4. The update screen has a new ethereal look with a scrollable changelog [UX]."
 }
