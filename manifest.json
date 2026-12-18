@@ -1,6 +1,6 @@
 {
-  "apk_version": 54,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v54.apk",
-  "apk_sha256": "c6c34978bc46d3d3980a293ba92f3e70d8ecf2d4bc80bffcf3d154f7a2d9ed86",
-  "changelog": "1. Partner lamp and shutter acknowledgement now checks the confirmed state, and applied commands clear with tracking and retry [SYNC].\n2. Boot update screen redraw is lighter and decorative telemetry tags are removed [UX].\n3. Poke, crown, SYNCED, widget, listener and notification sync paths are tightened so both phones agree [SYNC]."
+  "apk_version": 56,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v56.apk",
+  "apk_sha256": "34ac118935d9c9a005daf86c862c5283f90c71cc470ae5511489f05f7fceef6c",
+  "changelog": "1. Never-accepted stakes past deadline void with nobody owing, confirmed by server before clearing [STAKES].\n2. Lamp and shutter clear state persists across restart, resets on room change [SYNC].\n3. Match denials show visibly; distinct notifications are not bucketed by minute [SYNC]."
 }
