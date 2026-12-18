@@ -1,6 +1,6 @@
 {
-  "apk_version": 52,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v52.apk",
-  "apk_sha256": "1a757a5f9c3fbbc0eb127833b9ba83adc15d6b7ea2ef35ee71d2229faa13859e",
-  "changelog": "1. Partner lamp and shutter commands now acknowledge and clear in the normal path, with pending status for shutter [SYNC].\n2. Lamp and shutter writes are critical in the sync queue [SYNC].\n3. Daily crown-steal count now syncs between paired phones [SYNC].\n4. Queued writes coerce rules-checked integer fields [STORAGE].\n5. Foreground playful alerts claim their notification ID so a late copy is less likely to post again [PUSH].\n6. In-app alert banners clear on backgrounding and queue in order [UX]."
+  "apk_version": 53,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v53.apk",
+  "apk_sha256": "83bbf318c3e8ebeb44e804b34f1ef3d9f545cdd46cc49a18a9555a59c6e83e43",
+  "changelog": "1. Update screen redrawn in warm machined-industrial style with code-drawn celestial chronometer, gear rings, orbit comet, energy rails and nixie readout; background and crest images removed from the boot scene [UX]."
 }
