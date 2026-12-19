@@ -1,6 +1,6 @@
 {
-  "apk_version": 56,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v56.apk",
-  "apk_sha256": "34ac118935d9c9a005daf86c862c5283f90c71cc470ae5511489f05f7fceef6c",
-  "changelog": "1. Never-accepted stakes past deadline void with nobody owing, confirmed by server before clearing [STAKES].\n2. Lamp and shutter clear state persists across restart, resets on room change [SYNC].\n3. Match denials show visibly; distinct notifications are not bucketed by minute [SYNC]."
+  "apk_version": 58,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v58.apk",
+  "apk_sha256": "b64bad5ae7139c83e016303821eaa36ba48407cdccf890d430f8fffe6622a5d2",
+  "changelog": "1. Partner lamp and shutter commands stored on server, sender view kept after reopen [SYNC].\n2. Stakes proposal screen; never-accepted stakes past deadline void [STAKES].\n3. Notification, widget and server updates [SYNC]."
 }
