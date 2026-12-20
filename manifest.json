@@ -1,6 +1,6 @@
 {
-  "apk_version": 58,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v58.apk",
-  "apk_sha256": "b64bad5ae7139c83e016303821eaa36ba48407cdccf890d430f8fffe6622a5d2",
-  "changelog": "1. Partner lamp and shutter commands stored on server, sender view kept after reopen [SYNC].\n2. Stakes proposal screen; never-accepted stakes past deadline void [STAKES].\n3. Notification, widget and server updates [SYNC]."
+  "apk_version": 62,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v62.apk",
+  "apk_sha256": "21e11bced31ebdd72d46be1bb2843fa1c7a27d400320a5cce81a904c8d16e550",
+  "changelog": "1. 50+ bugs murdered. Server torn open, guts rearranged, stitched back together. It was personal.\n2. Challenge accept stopped pretending it was locked before the server said yes. HERE means actually here now, not a ghost haunting the screen.\n3. Lamp and shutter zombie commands are dead. Old taps cannot crawl back and flip things later.\n4. Stop from lock screen, or hit the 12-hour cap, and your partner finally gets told. Banked seconds are not getting eaten.\n5. Double-tap stop all you want. It will not panic. Partner pushes use server time now because phone clocks are liars.\n6. Live notification knows the session from minute one. “Unknown” no longer gets dressed up as “running.”\n7. Proposal popup waits its turn instead of jumping in your face. Web backup writes stopped being sloppy too."
 }
