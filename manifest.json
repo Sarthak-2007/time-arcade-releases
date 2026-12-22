@@ -1,6 +1,6 @@
 {
-  "apk_version": 62,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v62.apk",
-  "apk_sha256": "21e11bced31ebdd72d46be1bb2843fa1c7a27d400320a5cce81a904c8d16e550",
-  "changelog": "1. 50+ bugs murdered. Server torn open, guts rearranged, stitched back together. It was personal.\n2. Challenge accept stopped pretending it was locked before the server said yes. HERE means actually here now, not a ghost haunting the screen.\n3. Lamp and shutter zombie commands are dead. Old taps cannot crawl back and flip things later.\n4. Stop from lock screen, or hit the 12-hour cap, and your partner finally gets told. Banked seconds are not getting eaten.\n5. Double-tap stop all you want. It will not panic. Partner pushes use server time now because phone clocks are liars.\n6. Live notification knows the session from minute one. “Unknown” no longer gets dressed up as “running.”\n7. Proposal popup waits its turn instead of jumping in your face. Web backup writes stopped being sloppy too."
+  "apk_version": 63,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v63.apk",
+  "apk_sha256": "56976070157a0ce2a313ad8383fe12878055cae3af2571c76c5cb528ccbadac7",
+  "changelog": "1. Dead notification token? App heals itself now, even swipe-killed, even after reboot. Google rotates it, we chase it down.\n2. WAITING forever while partner already joined: murdered. Both phones finally agree who's in the room.\n3. Ghost seat in a full room no longer slams the door with PERMISSION_DENIED. Reclaim it or get an honest ROOM_FULL.\n4. Server torn open again: rules guards, worker ranks tokens by real freshness, cleanup retries instead of giving up.\n5. Health check time-bomb defused. No hourly failure spam from January.\n6. Auth hiccups, queue wedges, watchdog loops: capped, bounded, told to your face instead of freezing silent.\n7. Foreground stays silent like you ruled. No cooldown. Buzz all you want."
 }
