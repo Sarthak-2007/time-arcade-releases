@@ -1,6 +1,6 @@
 {
-  "apk_version": 63,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v63.apk",
-  "apk_sha256": "56976070157a0ce2a313ad8383fe12878055cae3af2571c76c5cb528ccbadac7",
-  "changelog": "1. Dead notification token? App heals itself now, even swipe-killed, even after reboot. Google rotates it, we chase it down.\n2. WAITING forever while partner already joined: murdered. Both phones finally agree who's in the room.\n3. Ghost seat in a full room no longer slams the door with PERMISSION_DENIED. Reclaim it or get an honest ROOM_FULL.\n4. Server torn open again: rules guards, worker ranks tokens by real freshness, cleanup retries instead of giving up.\n5. Health check time-bomb defused. No hourly failure spam from January.\n6. Auth hiccups, queue wedges, watchdog loops: capped, bounded, told to your face instead of freezing silent.\n7. Foreground stays silent like you ruled. No cooldown. Buzz all you want."
+  "apk_version": 64,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v64.apk",
+  "apk_sha256": "bb0bb3503e05ce137571f9ea10b02096355bc014b794c4916216a132409ad04d",
+  "changelog": "1. Notification gate stopped trusting one little flag. Android itself must agree you are inside the app before anything stays quiet.\n2. Partner clocked in while you are out: notification lands even swipe-killed. No silent eating.\n3. Partner-live stays in your tray until YOU swipe or tap it. Partner stops, app opens: it stays. No auto-clearing, locked in.\n4. Cold-start clock-in before sign-in no longer drops the partner ping."
 }
