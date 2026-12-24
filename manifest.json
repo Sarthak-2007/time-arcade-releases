@@ -1,6 +1,6 @@
 {
-  "apk_version": 64,
-  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v64.apk",
-  "apk_sha256": "bb0bb3503e05ce137571f9ea10b02096355bc014b794c4916216a132409ad04d",
-  "changelog": "1. Notification gate stopped trusting one little flag. Android itself must agree you are inside the app before anything stays quiet.\n2. Partner clocked in while you are out: notification lands even swipe-killed. No silent eating.\n3. Partner-live stays in your tray until YOU swipe or tap it. Partner stops, app opens: it stays. No auto-clearing, locked in.\n4. Cold-start clock-in before sign-in no longer drops the partner ping."
+  "apk_version": 65,
+  "apk_url": "https://raw.githubusercontent.com/Sarthak-2007/time-arcade-releases/main/builds/TimeArcade_v65.apk",
+  "apk_sha256": "6faac0a642148d77a434458a45c68fee7ff41ac99449c4899659ea307f09296a",
+  "changelog": "1. Partner clocked in: notification now survives a full day offline and never expires in your tray. Stays until YOU swipe or tap it.\n2. Buzz survives an hour offline instead of dying in 3 minutes. No more silent eating.\n3. Clock-in during room join/probe no longer drops the partner ping. Buzz during join queues instead of vanishing.\n4. Token healing hardened: one writer, real retries, no stale token overwriting a fresh one.\n5. App stamps its version in the cloud, so which build each phone runs is provable, not guessed."
 }
